@@ -1,0 +1,12 @@
+SITE DE NATAL PARA BELLA
+
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta bella_natal_site.
+3. Dê dois cliques em index.html para abrir no navegador.
+
+A foto já incluída é assets/bella-foto-1.webp.
+Os espaços para as outras duas fotos e os dois vídeos foram deixados reservados.
+Quando você enviar os arquivos restantes, posso atualizar o site e colocar cada um no lugar certo.
+
+Para publicar na internet, envie a pasta inteira bella_natal_site para um serviço de hospedagem estática, mantendo a pasta assets junto com index.html.
